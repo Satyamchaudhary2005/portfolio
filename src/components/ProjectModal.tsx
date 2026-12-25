@@ -3,8 +3,7 @@ import { createPortal } from "react-dom"
 import { AnimatePresence, motion } from "motion/react"
 import { ArrowUpRight, X } from "lucide-react"
 
-import { ProjectPreview } from "@/components/previews"
-import { ScaledFrame } from "@/components/ScaledFrame"
+import { ProjectVisual } from "@/components/previews"
 import type { Project } from "@/data/portfolio"
 
 export function ProjectModal({
@@ -104,9 +103,13 @@ export function ProjectModal({
               className="max-h-[88vh] overflow-y-auto overscroll-contain rounded-3xl border border-white/10 bg-[#0c0c0e] shadow-[0_40px_120px_-20px_rgba(0,0,0,0.9)]"
             >
               <div className="relative aspect-[16/10] w-full overflow-hidden border-b border-white/10 bg-ink">
-                <ScaledFrame>
-                  <ProjectPreview previewKey={project.previewKey} />
-                </ScaledFrame>
+                <ProjectVisual project={project} />
+                {project.liveUrl && (
+                  <span className="pointer-events-none absolute right-16 top-3 z-10 inline-flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-ink/80 px-2.5 py-1 font-mono text-[9px] font-semibold uppercase tracking-[0.16em] text-emerald-300 backdrop-blur">
+                    <span className="size-1.5 rounded-full bg-emerald-400 shadow-[0_0_8px_rgba(52,211,153,0.9)]" />
+                    Live
+                  </span>
+                )}
                 <div className="pointer-events-none absolute inset-x-0 bottom-0 h-16 bg-gradient-to-t from-[#0c0c0e] to-transparent" />
               </div>
 

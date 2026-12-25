@@ -1,4 +1,6 @@
-import type { PreviewKey } from "@/data/portfolio"
+import type { PreviewKey, Project } from "@/data/portfolio"
+
+import { ScaledFrame } from "@/components/ScaledFrame"
 
 import { BotPreview } from "./BotPreview"
 import { CollabPreview } from "./CollabPreview"
@@ -19,4 +21,25 @@ export function ProjectPreview({ previewKey }: { previewKey: PreviewKey }) {
     case "pets":
       return <PetPreview />
   }
+}
+
+export function ProjectVisual({ project }: { project: Project }) {
+  if (project.screenshot) {
+    return (
+      <img
+        src={project.screenshot}
+        alt={`${project.title} screenshot`}
+        loading="lazy"
+        decoding="async"
+        draggable={false}
+        className="h-full w-full object-cover"
+      />
+    )
+  }
+
+  return (
+    <ScaledFrame>
+      <ProjectPreview previewKey={project.previewKey} />
+    </ScaledFrame>
+  )
 }

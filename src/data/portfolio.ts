@@ -232,6 +232,7 @@ export type Project = {
   stack: string[]
   metrics: { value: string; label: string }[]
   previewKey: PreviewKey
+  screenshot?: string
   windowLabel: string
   liveUrl?: string
   liveLabel?: string
@@ -262,6 +263,7 @@ export const projects: Project[] = [
       { value: "CI/CD", label: "error monitoring & delivery" },
     ],
     previewKey: "tournax",
+    screenshot: "/screenshots/tournax.webp",
     windowLabel: "tournax.fun",
     liveUrl: "https://tournax.fun",
     liveLabel: "Visit TournaX.fun",
@@ -290,7 +292,10 @@ export const projects: Project[] = [
       { value: "REST", label: "rate-limited & sanitized" },
     ],
     previewKey: "donation",
-    windowLabel: "~/projects/donation-platform",
+    screenshot: "/screenshots/donation-platform.webp",
+    windowLabel: "project-showcase/donation-platform",
+    liveUrl: "https://project-showcase-yf95p93mtni.qoder.website/donation-platform/index.html",
+    liveLabel: "Open DonationMart",
     highlights: ["Razorpay integration", "Admin analytics", "Donation tiers"],
   },
   {
@@ -316,7 +321,10 @@ export const projects: Project[] = [
       { value: "Full-text", label: "search + AI-ready tags" },
     ],
     previewKey: "collab",
-    windowLabel: "collab-learn.app",
+    screenshot: "/screenshots/collab-learn.webp",
+    windowLabel: "project-showcase/collab-learn",
+    liveUrl: "https://project-showcase-yf95p93mtni.qoder.website/collab-learn/index.html",
+    liveLabel: "Open Collab Learn",
     highlights: ["Gamification", "Full-text search", "Peer moderation"],
   },
   {
@@ -368,7 +376,10 @@ export const projects: Project[] = [
       { value: "−40%", label: "listing lookup time" },
     ],
     previewKey: "pets",
-    windowLabel: "~/projects/pet-adoption",
+    screenshot: "/screenshots/pet-adoption.webp",
+    windowLabel: "project-showcase/pet-adoption",
+    liveUrl: "https://project-showcase-yf95p93mtni.qoder.website/pet-adoption/index.html",
+    liveLabel: "Open Pet Adoption",
     highlights: ["Indexed search", "Role-based access", "Secure sessions"],
   },
 ]
