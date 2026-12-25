@@ -189,7 +189,7 @@ export function Hero() {
                 className="btn-ghost"
               >
                 <Download className="size-4" />
-                Download résumé
+                Download RESUME
               </a>
             </motion.div>
 
@@ -275,10 +275,10 @@ export function Hero() {
                 </span>
                 <span className="flex flex-col leading-tight">
                   <span className="font-mono text-[9px] uppercase tracking-[0.18em] text-white/40">
-                    Open source
+                    Certified
                   </span>
                   <span className="text-xs font-semibold text-white">
-                    GSSoC &apos;25 Contributor
+                    AI — Infosys Foundation
                   </span>
                 </span>
               </div>

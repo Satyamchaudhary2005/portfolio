@@ -101,7 +101,7 @@ export function Footer() {
                   download="Satyam-Chaudhary.pdf"
                   className="transition-colors hover:text-white"
                 >
-                  Résumé (PDF)
+                  RESUME (PDF)
                 </a>
               </li>
             </ul>

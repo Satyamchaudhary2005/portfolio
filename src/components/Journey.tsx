@@ -72,7 +72,7 @@ export function Journey() {
                 </TextEffect>
               </h2>
               <p className="mt-6 max-w-sm text-sm leading-relaxed text-white/55 sm:text-base">
-                Hackathons, open source, and shipped products — every step
+                Hackathons, certifications, and shipped products — every step
                 added a layer of range, from first prototypes to a live SaaS
                 platform with CI/CD and error monitoring.
               </p>

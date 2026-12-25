@@ -94,7 +94,7 @@ export const stats = [
     value: 5,
     suffix: "+",
     label: "Full-stack projects shipped",
-    detail: "From live SaaS to open-source tools",
+    detail: "From live SaaS to real-time bots",
   },
   {
     value: 10000,
@@ -396,9 +396,9 @@ export const journey = [
   },
   {
     year: "2025",
-    title: "Went full-stack. Went open source.",
+    title: "Went full-stack. Shipped real products.",
     description:
-      "Built products end to end, learned to design for concurrency and scale, and joined the open-source community.",
+      "Built products end to end, learned to design for concurrency and scale, and put them in front of real users.",
     items: [
       {
         title: "Donation Platform",
@@ -417,12 +417,6 @@ export const journey = [
         meta: "Jan 2025 – May 2025",
         text: "Built an adoption marketplace with indexed MongoDB queries, supporting 10,000+ pet records with sub-200ms responses.",
         tags: ["MongoDB", "Sub-200ms", "−40% lookup time"],
-      },
-      {
-        title: "GirlScript Summer of Code 2025",
-        meta: "Open source",
-        text: "Contributed to open-source projects as a GSSoC 2025 contributor.",
-        tags: ["GSSoC 2025", "Contributor"],
       },
       {
         title: "MUIT Hackathon 2025",
@@ -467,12 +461,12 @@ export const education = [
 ]
 
 export const certifications = [
+  "Certification Course on Artificial Intelligence — Infosys Foundation",
   "Deloitte Australia Cyber Job Simulation — Forage",
   "Full Stack Developer Certification — OneRoadmap",
 ]
 
 export const achievements = [
-  "GirlScript Summer of Code (GSSoC) 2025 — Contributor",
   "Smart India Hackathon 2024 — Participant",
   "MUIT Hackathon 2025 — Participant",
 ]

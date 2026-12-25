@@ -197,7 +197,7 @@ export function Contact() {
                     className="btn-ghost flex-1 sm:flex-none"
                   >
                     <Download className="size-4" />
-                    Résumé
+                    RESUME
                   </a>
                   <span role="status" aria-live="polite" className="sr-only">
                     {copied ? "Email address copied to clipboard" : ""}
